@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>🎵 오늘의 글로벌 음악 산업 뉴스 (2026-12-09)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Pretendard', sans-serif;
+            background-color: #f9f9f9;
+            color: #222;
+            padding: 40px;
+            max-width: 900px;
+            margin: 0px;
+        }
+        header {
+          max-width: 900px;
+          margin: auto;
+          position: sticky;
+          top: 0;
+          background: #fff;
+          padding: 20px;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+          z-index: 100;
+        }
+        h1 {
+          font-size: 2rem;
+          margin: 0 0 10px;
+          padding: 0;
+        }
+        nav {
+          display: flex;
+          gap: 20px;
+          overflow-x: auto;
+          scrollbar-width: none; /* Firefox */
+          -ms-overflow-style: none;  /* IE, Edge */
+          padding-bottom: 10px;
+        }
+        nav::-webkit-scrollbar {
+          display: none;  /* Chrome, Safari */
+        }
+        nav a {
+          text-decoration: none;
+          color: #444;
+          font-weight: 500;
+          font-size: 0.95rem;
+          padding: 6px 10px;
+          border-radius: 5px;
+          transition: background 0.2s;
+          white-space: nowrap;
+        }
+        nav a.active {
+          background-color: #2b4cb3;
+          color: #fff;
+        }
+        nav a:hover {
+          background-color: #e0e0e0;
+        }
+        main {
+          max-width: 900px;
+          margin: auto;
+          padding: 40px 20px;
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 50px;
+            color: #2b4cb3;
+        }
+        .article {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .article h3 {
+            margin: 0 0 10px;
+            font-size: 1.2rem;
+            color: #111;
+        }
+        .article p {
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+        .article a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        .article a:hover {
+            text-decoration: underline;
+        }
+        .nav-wrapper {
+          max-width: 900px;
+          margin: auto;
+          position: relative;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          padding: 10px 0;
+          background: #fff;
+        }
+        
+        .nav-wrapper button {
+          background: #f0f0f0;
+          border: none;
+          border-radius: 6px;
+          padding: 6px 10px;
+          font-size: 16px;
+          cursor: pointer;
+          transition: background 0.2s;
+        }
+        .nav-wrapper button:hover {
+          background: #e0e0e0;
+        }
+        
+        #category-nav {
+          flex: 1;
+          display: flex;
+          overflow-x: auto;
+          gap: 20px;
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+        }
+        #category-nav::-webkit-scrollbar {
+          display: none;
+        }
+        footer {
+            margin-top: 60px;
+            font-size: 0.9rem;
+            color: #999;
+            text-align: center;
+        }
+    /*
+       #sidebar {
+        position: fixed;
+        bottom: 30px;
+        left: 20px;
+        width: 150px;
+        background-color: rgba(255, 255, 255, 0.2);
+        padding: 10px 12px;
+        border-radius: 10px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+        transition: top 0.3s ease;
+        font-family: 'Segoe UI', sans-serif;
+        backdrop-filter: blur(3px); /* 흐림 효과 */
+        cursor: move;
+        transition: all 0.3s;
+      }
+
+      #sidebar a {
+        display: block;
+        margin: 8px 0;
+        color: #222;
+        text-decoration: none;
+        font-weight: 400;
+        font-size: 12px;
+        transition: color 0.2s;
+      }
+    #toggle-button {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 40px;
+        height: 40px;
+        background-color: #ffffffcc;
+        border: 1px solid #ccc;
+        border-radius: 50%;
+        font-size: 20px;
+        text-align: center;
+        line-height: 40px;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        backdrop-filter: blur(5px);
+      }
+      #sidebar a:hover {
+        color: #007BFF;
+      }
+      }
+
+
+          html {
+            scroll-behavior: smooth;
+          }
+          /* 모바일 숨김 처리 */
+          @media (max-width: 768px) {
+            #sidebar {
+              display: none;
+            }
+            #toggle-button {
+              display: none;
+            }
+          }
+    */
+    </style>
+</head>
+<body>
+
+<nav class="gnb">
+  <a href="/music-newsletter/index.html">🏠 오늘의 뉴스</a>
+  <a href="/music-newsletter/archive.html">📁 일자 별 아카이브</a>
+  <a href="/music-newsletter/category.html">📚 카테고리 별 아카이브</a>
+</nav>
+<style>
+  .gnb {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    gap: 2rem;
+    font-weight: bold;
+    z-index: 1000;
+  }
+  .gnb a {
+    text-decoration: none;
+    color: #2b4cb3;
+  }
+  .gnb a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+    <header>
+    <h1>🎵 오늘의 글로벌 음악 산업 뉴스 (2026-12-09)</h1>
+    <div class="nav-wrapper">
+        <button id="scroll-left">◀</button>
+        <nav id="category-nav">
+          <!--
+            <div id='toggle-button'>☰</div>
+            <div id="sidebar">
+          -->
+    <a href='#general'>General</a><a href='#k-pop_music_industry'>K-pop Music Industry</a><a href='#india_music_industry'>India Music Industry</a><a href='#industry_leadership_changes'>Industry Leadership Changes</a><a href='#financial_developments,_mergers_and_acquisitions'>Financial Developments, Mergers and Acquisitions</a><a href='#legal_and_copyright_matters'>Legal and Copyright Matters</a><a href='#technological_initiatives'>Technological Initiatives</a><a href='#market_insights'>Market Insights</a><a href='#music_industry'>Music Industry</a><a href='#live_entertainment'>Live Entertainment</a>
+        </nav>
+        <button id="scroll-right">▶</button>
+      </div>
+    </header>
+    <main>
+    <h2 id='general'>📰 General</h2>
+            <div class="article">
+                <h3>Warner Music Group acquires recorded music and publishing catalogs of Swedish rapper Ant Wan</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> The company says the acquisition is part of its strategy to acquire and develop catalogs in Sweden and across the Nordics.
+<p><a href="https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/" target="_blank">https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Sir Lucian Grainge’s message for DSPs: Premium music is worth more than ‘325 million other pieces of stuff’</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> Grainge’s bottom line? “Better compensation for those artists that create the value on the platforms.”
+<p><a href="https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/" target="_blank">https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Vevo shock: Video service to shut down in early 2027</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> Online estimates suggest Vevo has somewhere in the region of 400 staff.
+<p><a href="https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/" target="_blank">https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Ashley Winton promoted to EVP, Global Creative Services & Catalog Development at Warner Chappell Music</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> The move brings the publisher's Creative Services and Global Catalog teams together in a single division.
+<p><a href="https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/" target="_blank">https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>‘Music streaming fraud is a serious problem in the industry with serious consequences.’</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> The following MBW op/ed comes from Stephen White, Chair of the Music Fights Fraud Alliance (MFFA) and Chief Product Officer at EMPIRE
+<p><a href="https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/" target="_blank">https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Primary Wave launches Artist Advisory Board with Pete Townshend and Questlove as first members</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> David Simoné to serve as Chairman of Primary Wave's Artist Advisory Board
+<p><a href="https://www.musicbusinessworldwide.com/primary-wave-launches-artist-advisory-board-with-pete-townshend-and-questlove-as-first-members/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/primary-wave-launches-artist-advisory-board-with-pete-townshend-and-questlove-as-first-members/" target="_blank">https://www.musicbusinessworldwide.com/primary-wave-launches-artist-advisory-board-with-pete-townshend-and-questlove-as-first-members/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Global value of music copyright hits $51.1B in 2025 as growth accelerates to 7.6%, says new Will Page report</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> Growth in the global value of music copyright accelerated in 2025, according to the eleventh annual estimate from economist Will Page.
+<p><a href="https://www.musicbusinessworldwide.com/global-value-of-music-copyright-hits-51-1b-in-2025-as-growth-accelerates-to-7-6-says-new-will-page-report/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/global-value-of-music-copyright-hits-51-1b-in-2025-as-growth-accelerates-to-7-6-says-new-will-page-report/" target="_blank">https://www.musicbusinessworldwide.com/global-value-of-music-copyright-hits-51-1b-in-2025-as-growth-accelerates-to-7-6-says-new-will-page-report/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>UK’s Ivors songwriter awards bar works containing AI-generated material, replacing 90% human-authorship rule</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> Entries are now open for The Ivors 2027, which drops its composition categories and adds Best Song for Screen.
+<p><a href="https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/" target="_blank">https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Mariah Carey and co-defendants awarded $596,000 in legal fees after defeating $20M ‘All I Want for Christmas Is You’ lawsuit</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> Songwriters Andy Stone and Troy Powers face over $700,000 in fees after the judge called their claims "at least objectively unreasonable, if not frivolous."
+<p><a href="https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/" target="_blank">https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>After ADOR contract battle, just two of NewJeans’ five members to return with new album in 2027. Minji turns to acting, Hanni goes solo and Danielle is out</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> ADOR says all four remaining members are open to reuniting as NewJeans. Danielle, whom it is suing, isn't mentioned.
+<p><a href="https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/" target="_blank">https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>The Tullamarines Sign Global Deal With Dew Process</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> The rising indie-pop/rock act strikes a global deal with Dew Process, the Brisbane-based label home of Tkay Maidza, Mallrat and the recently-signed Emily Rink.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/pro/the-tullamarines-sign-global-deal-dew-process/" target="_blank">https://www.billboard.com/pro/the-tullamarines-sign-global-deal-dew-process/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Michael Harrison Appointed President of Asia Touring For AEG Presents</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> LOS ANGELES &#8212; Michael Harrison is promoted at AEG Presents, where he’ll now oversee the company’s touring business across Asia in a newly-created role. Announced this week, Harrison is appointed president of Asia Touring and will remain in Los Angeles and continue to report to Rich Schaefer, president of global touring. In this new position, [&#8230;]</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/pro/michael-harrison-president-asia-touring-aeg-presents/" target="_blank">https://www.billboard.com/pro/michael-harrison-president-asia-touring-aeg-presents/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> The former POTUS, like so many of us, fell in love with Olivia Dean’s “So Easy (to Fall in Love),” plus songs by Beyonce, Luke Combs, Noah Kahan, Gracie Abrams and Bruce Springsteen.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/music/music-news/barack-obama-2026-playlist-bruce-springsteen-olivia-dean-1236399683/" target="_blank">https://www.billboard.com/music/music-news/barack-obama-2026-playlist-bruce-springsteen-olivia-dean-1236399683/</a></p>
+            </div>
+            <h2 id='k-pop_music_industry'>📰 K-pop Music Industry</h2>
+            <div class="article">
+                <h3>Lee Joon Gi In Talks + Kim Young Kwang Reported To Star In New Drama</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <p>Lee Joon Gi and Kim Young Kwang may be starring together in a new drama! On December 9, Sports Donga reported that Lee Joon Gi has been offered the role of Lee Kang Jin, while Kim Young Kwang is in talks to play Choi Sang Hyun in the upcoming drama “Hangang.” In response to the&#8230; <a class="more-link" href="https://www.soompi.com/article/1895694wpp/lee-joon-gi-in-talks-kim-young-kwang-reported-to-star-in-new-drama">Continue reading <span class="screen-reader-text">Lee Joon Gi In Talks + Kim Young Kwang Reported To Star In New Drama</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1895694wpp/lee-joon-gi-in-talks-kim-young-kwang-reported-to-star-in-new-drama">Lee Joon Gi In Talks + Kim Young Kwang Reported To Star In New Drama</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1895694wpp/lee-joon-gi-in-talks-kim-young-kwang-reported-to-star-in-new-drama" target="_blank">https://www.soompi.com/article/1895694wpp/lee-joon-gi-in-talks-kim-young-kwang-reported-to-star-in-new-drama</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Lee Jun Hyuk’s New Occult Drama “EXCITATIO” Unveils Intriguing First Poster</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <p>SBS’s upcoming Friday-Saturday drama “EXCITATIO” has unveiled its first poster! Set in the brutal world of Korea’s fiercely competitive college entrance exam system, “EXCITATIO” follows students who become obsessed with improving their grades and are lured by a mysterious stimulant that awakens strange supernatural abilities. As their classmates begin to die one by one, an&#8230; <a class="more-link" href="https://www.soompi.com/article/1895563wpp/lee-jun-hyuks-new-occult-drama-excitatio-unveils-intriguing-first-poster">Continue reading <span class="screen-reader-text">Lee Jun Hyuk’s New Occult Drama “EXCITATIO” Unveils Intriguing First Poster</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1895563wpp/lee-jun-hyuks-new-occult-drama-excitatio-unveils-intriguing-first-poster">Lee Jun Hyuk’s New Occult Drama “EXCITATIO” Unveils Intriguing First Poster</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1895563wpp/lee-jun-hyuks-new-occult-drama-excitatio-unveils-intriguing-first-poster" target="_blank">https://www.soompi.com/article/1895563wpp/lee-jun-hyuks-new-occult-drama-excitatio-unveils-intriguing-first-poster</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>15 Actors Who Made Their Screen Debut 10 Years Ago</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <p>From breakout leads to actors who have gradually built up their careers from supporting roles, these stars made their on-screen debut a decade ago in 2016. Here are 15 actors who broke out into the scene 10 years ago: Go Min Si (1995) Go Min Si made her screen debut through the web drama &#8220;72&#8230; <a class="more-link" href="https://www.soompi.com/article/1892692wpp/15-actors-who-made-their-screen-debut-10-years-ago">Continue reading <span class="screen-reader-text">15 Actors Who Made Their Screen Debut 10 Years Ago</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1892692wpp/15-actors-who-made-their-screen-debut-10-years-ago">15 Actors Who Made Their Screen Debut 10 Years Ago</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1892692wpp/15-actors-who-made-their-screen-debut-10-years-ago" target="_blank">https://www.soompi.com/article/1892692wpp/15-actors-who-made-their-screen-debut-10-years-ago</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Watch: Kim Seon Ho And Kim Yun Seok’s New Drama “My Ghostly Running Mate” Confirms Premiere Date With 1st Behind-The-Scenes Video</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <p>Kim Seon Ho and Kim Yun Seok’s upcoming weekend drama “My Ghostly Running Mate” has unveiled its premiere date with the release of its first behind-the-scenes video! On December 9, tvN announced that the drama will premiere on January 16, 2027, and released a behind-the-scenes video capturing the first meeting between Kim Yun Seok and&#8230; <a class="more-link" href="https://www.soompi.com/article/1895498wpp/watch-kim-seon-ho-and-kim-yun-seoks-new-drama-my-ghostly-running-mate-confirms-premiere-date-with-1st-behind-the-scenes-video">Continue reading <span class="screen-reader-text">Watch: Kim Seon Ho And Kim Yun Seok’s New Drama “My Ghostly Running Mate” Confirms Premiere Date With 1st Behind-The-Scenes Video</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1895498wpp/watch-kim-seon-ho-and-kim-yun-seoks-new-drama-my-ghostly-running-mate-confirms-premiere-date-with-1st-behind-the-scenes-video">Watch: Kim Seon Ho And Kim Yun Seok’s New Drama “My Ghostly Running Mate” Confirms Premiere Date With 1st Behind-The-Scenes Video</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1895498wpp/watch-kim-seon-ho-and-kim-yun-seoks-new-drama-my-ghostly-running-mate-confirms-premiere-date-with-1st-behind-the-scenes-video" target="_blank">https://www.soompi.com/article/1895498wpp/watch-kim-seon-ho-and-kim-yun-seoks-new-drama-my-ghostly-running-mate-confirms-premiere-date-with-1st-behind-the-scenes-video</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Lee Chae Min In Talks To Star In New Romantic Comedy</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <p>Lee Chae Min may be starring in a new romantic comedy! On December 9, MyDaily reported that Lee Chae Min has been cast as the lead of the upcoming drama “Drama Change.” In response to the report, his agency VARO Entertainment shared, “Lee Chae Min has received an offer to appear in ‘Drama Change’ and&#8230; <a class="more-link" href="https://www.soompi.com/article/1895657wpp/lee-chae-min-in-talks-to-star-in-new-romantic-comedy">Continue reading <span class="screen-reader-text">Lee Chae Min In Talks To Star In New Romantic Comedy</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1895657wpp/lee-chae-min-in-talks-to-star-in-new-romantic-comedy">Lee Chae Min In Talks To Star In New Romantic Comedy</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1895657wpp/lee-chae-min-in-talks-to-star-in-new-romantic-comedy" target="_blank">https://www.soompi.com/article/1895657wpp/lee-chae-min-in-talks-to-star-in-new-romantic-comedy</a></p>
+            </div>
+            <h2 id='india_music_industry'>📰 India Music Industry</h2>
+            <div class="article">
+                <h3>NewJeans to Return as a Duo With a New Album in 2027</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <figure><img alt="" class="attachment-medium size-medium wp-post-image" height="320" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/Haerin-and-Hyein-newjeans-480x320.jpg" width="480" /></figure>
+<p>The K-pop girl group, which began with five members, now comprises Haerin and Hyein</p>
+<p>The post <a href="https://rollingstoneindia.com/newjeans-to-return-as-a-duo-with-a-new-album-in-2027/">NewJeans to Return as a Duo With a New Album in 2027</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/newjeans-to-return-as-a-duo-with-a-new-album-in-2027/" target="_blank">https://rollingstoneindia.com/newjeans-to-return-as-a-duo-with-a-new-album-in-2027/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Frank Miller, ‘Sin City’ Comics Creator Who Reinvented Batman, Dead at 69</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <figure><img alt="" class="attachment-medium size-medium wp-post-image" height="320" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/frank-miller-obit-480x320.jpg" width="480" /></figure>
+<p>Writer and artist changed the course of comic-book history with The Dark Knight Returns</p>
+<p>The post <a href="https://rollingstoneindia.com/frank-miller-sin-city-comics-creator-who-reinvented-batman-dead-at-69/">Frank Miller, ‘Sin City’ Comics Creator Who Reinvented Batman, Dead at 69</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/frank-miller-sin-city-comics-creator-who-reinvented-batman-dead-at-69/" target="_blank">https://rollingstoneindia.com/frank-miller-sin-city-comics-creator-who-reinvented-batman-dead-at-69/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>The Race for the Album of the Year Grammy Is Packed With Superstars. Who Will Come Out on Top?</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <figure><img alt="" class="attachment-medium size-medium wp-post-image" height="320" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/olivia-raye-rosa-aoty-fyc-480x320.jpg" width="480" /></figure>
+<p>Olivia Rodrigo may be the frontrunner, but Rosalía and Raye could put up a good challenge. And, oh yeah, Taylor Swift is in the mix, too</p>
+<p>The post <a href="https://rollingstoneindia.com/the-race-for-the-album-of-the-year-grammy-is-packed-with-superstars-who-will-come-out-on-top/">The Race for the Album of the Year Grammy Is Packed With Superstars. Who Will Come Out on Top?</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/the-race-for-the-album-of-the-year-grammy-is-packed-with-superstars-who-will-come-out-on-top/" target="_blank">https://rollingstoneindia.com/the-race-for-the-album-of-the-year-grammy-is-packed-with-superstars-who-will-come-out-on-top/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Mariah Carey Scores Nearly $600K in Legal Fees After ‘All I Want for Christmas Is You’ Copyright Win</h3>
+                <p><strong>날짜:</strong> 2026-12-09</p>
+                <p><strong>요약:</strong> <figure><img alt="" class="attachment-medium size-medium wp-post-image" height="320" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/mariah-carey-wins-lawsuit-480x320.jpg" width="480" /></figure>
+<p>Andy Stone unsuccessfully sued Carey for $20 million, claiming her holiday hit copied his 1980s song of the same name</p>
+<p>The post <a href="https://rollingstoneindia.com/mariah-carey-scores-nearly-600k-in-legal-fees-after-all-i-want-for-christmas-is-you-copyright-win/">Mariah Carey Scores Nearly $600K in Legal Fees After ‘All I Want for Christmas Is You’ Copyright Win</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/mariah-carey-scores-nearly-600k-in-legal-fees-after-all-i-want-for-christmas-is-you-copyright-win/" target="_blank">https://rollingstoneindia.com/mariah-carey-scores-nearly-600k-in-legal-fees-after-all-i-want-for-christmas-is-you-copyright-win/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Rainburn’s Frontman Nearly Drowned at Sea. He Turned It Into A Concept Album</h3>
+                <p><strong>날짜:</strong> 2026-12-08</p>
+                <p><strong>요약:</strong> <figure><img alt="Rainburn" class="attachment-medium size-medium wp-post-image" height="320" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/Rainburn-opening-for-Opeth-Aarya-Achal-and-Satvik-Arun-Kikkeri-480x320.png" width="480" /></figure>
+<p>On ‘Thirty-Seven,’ the Bengaluru-based band’s vocalist-guitarist Vats Iyengar sings the thoughts on death, god and love that cycled through his mind after his kayak capsized</p>
+<p>The post <a href="https://rollingstoneindia.com/rainburn-thirty-seven-concept-album-interview/">Rainburn’s Frontman Nearly Drowned at Sea. He Turned It Into A Concept Album</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/rainburn-thirty-seven-concept-album-interview/" target="_blank">https://rollingstoneindia.com/rainburn-thirty-seven-concept-album-interview/</a></p>
+            </div>
+            
+        <script>
+        const navLinks = document.querySelectorAll('nav a');
+        const sections = [...document.querySelectorAll('main h2')];
+    
+        window.addEventListener('scroll', () => {
+          let current = '';
+          for (const section of sections) {
+            const sectionTop = section.offsetTop - 120;
+            if (pageYOffset >= sectionTop) {
+              current = section.getAttribute('id');
+            }
+          }
+    
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + current) {
+              link.classList.add('active');
+              
+              // 👉 메뉴가 너무 길 경우, 해당 메뉴 자동 스크롤
+              link.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+
+            }
+          });
+        });
+        document.getElementById('scroll-left').addEventListener('click', () => {
+          document.getElementById('category-nav').scrollBy({ left: -200, behavior: 'smooth' });
+        });
+
+        document.getElementById('scroll-right').addEventListener('click', () => {
+          document.getElementById('category-nav').scrollBy({ left: 200, behavior: 'smooth' });
+        });
+      </script>
+</main>
+</body>
+</html>
