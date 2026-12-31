@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>🎵 오늘의 글로벌 음악 산업 뉴스 (2026-12-31)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Pretendard', sans-serif;
+            background-color: #f9f9f9;
+            color: #222;
+            padding: 40px;
+            max-width: 900px;
+            margin: 0px;
+        }
+        header {
+          max-width: 900px;
+          margin: auto;
+          position: sticky;
+          top: 0;
+          background: #fff;
+          padding: 20px;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+          z-index: 100;
+        }
+        h1 {
+          font-size: 2rem;
+          margin: 0 0 10px;
+          padding: 0;
+        }
+        nav {
+          display: flex;
+          gap: 20px;
+          overflow-x: auto;
+          scrollbar-width: none; /* Firefox */
+          -ms-overflow-style: none;  /* IE, Edge */
+          padding-bottom: 10px;
+        }
+        nav::-webkit-scrollbar {
+          display: none;  /* Chrome, Safari */
+        }
+        nav a {
+          text-decoration: none;
+          color: #444;
+          font-weight: 500;
+          font-size: 0.95rem;
+          padding: 6px 10px;
+          border-radius: 5px;
+          transition: background 0.2s;
+          white-space: nowrap;
+        }
+        nav a.active {
+          background-color: #2b4cb3;
+          color: #fff;
+        }
+        nav a:hover {
+          background-color: #e0e0e0;
+        }
+        main {
+          max-width: 900px;
+          margin: auto;
+          padding: 40px 20px;
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 50px;
+            color: #2b4cb3;
+        }
+        .article {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .article h3 {
+            margin: 0 0 10px;
+            font-size: 1.2rem;
+            color: #111;
+        }
+        .article p {
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+        .article a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        .article a:hover {
+            text-decoration: underline;
+        }
+        .nav-wrapper {
+          max-width: 900px;
+          margin: auto;
+          position: relative;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          padding: 10px 0;
+          background: #fff;
+        }
+        
+        .nav-wrapper button {
+          background: #f0f0f0;
+          border: none;
+          border-radius: 6px;
+          padding: 6px 10px;
+          font-size: 16px;
+          cursor: pointer;
+          transition: background 0.2s;
+        }
+        .nav-wrapper button:hover {
+          background: #e0e0e0;
+        }
+        
+        #category-nav {
+          flex: 1;
+          display: flex;
+          overflow-x: auto;
+          gap: 20px;
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+        }
+        #category-nav::-webkit-scrollbar {
+          display: none;
+        }
+        footer {
+            margin-top: 60px;
+            font-size: 0.9rem;
+            color: #999;
+            text-align: center;
+        }
+    /*
+       #sidebar {
+        position: fixed;
+        bottom: 30px;
+        left: 20px;
+        width: 150px;
+        background-color: rgba(255, 255, 255, 0.2);
+        padding: 10px 12px;
+        border-radius: 10px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+        transition: top 0.3s ease;
+        font-family: 'Segoe UI', sans-serif;
+        backdrop-filter: blur(3px); /* 흐림 효과 */
+        cursor: move;
+        transition: all 0.3s;
+      }
+
+      #sidebar a {
+        display: block;
+        margin: 8px 0;
+        color: #222;
+        text-decoration: none;
+        font-weight: 400;
+        font-size: 12px;
+        transition: color 0.2s;
+      }
+    #toggle-button {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 40px;
+        height: 40px;
+        background-color: #ffffffcc;
+        border: 1px solid #ccc;
+        border-radius: 50%;
+        font-size: 20px;
+        text-align: center;
+        line-height: 40px;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        backdrop-filter: blur(5px);
+      }
+      #sidebar a:hover {
+        color: #007BFF;
+      }
+      }
+
+
+          html {
+            scroll-behavior: smooth;
+          }
+          /* 모바일 숨김 처리 */
+          @media (max-width: 768px) {
+            #sidebar {
+              display: none;
+            }
+            #toggle-button {
+              display: none;
+            }
+          }
+    */
+    </style>
+</head>
+<body>
+
+<nav class="gnb">
+  <a href="/music-newsletter/index.html">🏠 오늘의 뉴스</a>
+  <a href="/music-newsletter/archive.html">📁 일자 별 아카이브</a>
+  <a href="/music-newsletter/category.html">📚 카테고리 별 아카이브</a>
+</nav>
+<style>
+  .gnb {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    gap: 2rem;
+    font-weight: bold;
+    z-index: 1000;
+  }
+  .gnb a {
+    text-decoration: none;
+    color: #2b4cb3;
+  }
+  .gnb a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+    <header>
+    <h1>🎵 오늘의 글로벌 음악 산업 뉴스 (2026-12-31)</h1>
+    <div class="nav-wrapper">
+        <button id="scroll-left">◀</button>
+        <nav id="category-nav">
+          <!--
+            <div id='toggle-button'>☰</div>
+            <div id="sidebar">
+          -->
+    <a href='#general'>General</a><a href='#k-pop_music_industry'>K-pop Music Industry</a><a href='#india_music_industry'>India Music Industry</a><a href='#industry_leadership_changes'>Industry Leadership Changes</a><a href='#financial_developments,_mergers_and_acquisitions'>Financial Developments, Mergers and Acquisitions</a><a href='#legal_and_copyright_matters'>Legal and Copyright Matters</a><a href='#technological_initiatives'>Technological Initiatives</a><a href='#market_insights'>Market Insights</a><a href='#music_industry'>Music Industry</a><a href='#live_entertainment'>Live Entertainment</a>
+        </nav>
+        <button id="scroll-right">▶</button>
+      </div>
+    </header>
+    <main>
+    <h2 id='general'>📰 General</h2>
+            <div class="article">
+                <h3>Judge enters final judgment against Kanye West over unlicensed ‘Donda’ listening party sample, with damages totaling $438,558</h3>
+                <p><strong>날짜:</strong> 2026-12-29</p>
+                <p><strong>요약:</strong> The total is below the $564,046 calculated by an expert for ARA at trial. That figure was based on ticket sales, Apple's payment to livestream the event, merchandise, and sales of a Yeezy x GAP jacket.
+<p><a href="https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/" rel="nofollow">Source</a></p></p>
+                <p><strong>링크:</strong> <a href="https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/" target="_blank">https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> As many of us map out our fitness goals for the new year, Miley Cyrus is letting us in on one of her go-to workouts.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/" target="_blank">https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> The rapper faces three felony charges following his Tuesday (Dec. 29) arrest.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/" target="_blank">https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>12 Latin Songs to Ring in the New Year</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> From "Dolce Vita" by DANNA and Belinda to "Superestrella" by Aitana, here's a list of uplifting tracks to welcome 2027.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/lists/latin-songs-new-years/" target="_blank">https://www.billboard.com/lists/latin-songs-new-years/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> Ahead of headlining the annual Rose Parade’s Grand Finale, the singer discusses the sixth anniversary of her Apple Music show and writing a new book.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/" target="_blank">https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> Check out this roundup of our year-end roundups — and a rundown of the big unresolved topics that will spill into next year.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/" target="_blank">https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> The rising star also described the ways she's felt "dehumanized" by pop stardom in a new essay.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/" target="_blank">https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> Brittni Mealy claims the rapper abused her for years. <em>Billboard </em>has now obtained a public copy of the legal filing.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/" target="_blank">https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> Warren’s smash took the baton from Miley Cyrus’ “Flowers.”</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/" target="_blank">https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> "Papa Swift got me a good one," the tight end shared.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/" target="_blank">https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> The rising country-rock ensemble is accused of copying a track by Nashville singer-songwriters Tony Lucca and Joe Firstman.</p>
+                <p><strong>링크:</strong> <a href="https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/" target="_blank">https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>‘Twas a Great Year for Live and Ticketing Startups, Which Secured Over $800 Million in Funding During 2026, Preliminary DMN Pro Data Shows</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> Earlier this week, preliminary DMN Pro data placed 2026’s core music industry funding at north of $13 billion and shed light on the prevalence of catalog raises therein. But live entertainment and ticketing startups also secured a substantial amount of capital on the year, to the tune of over $800 million in total. As with [&#8230;]</p>
+                <p><strong>링크:</strong> <a href="https://www.digitalmusicnews.com/2026/12/30/live-ticketing-music-industry-funding-2026/" target="_blank">https://www.digitalmusicnews.com/2026/12/30/live-ticketing-music-industry-funding-2026/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Who’s Gonna Be Number One In ’27? Spotify Shaking Off Strong Subscriber Surges from Apple Music and YouTube, Latest DMN Pro Marketshare Data Reveals</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> Last week, DMN Pro shed light on YouTube Music’s continued paid-user expansion as well as Apple Music’s own third-quarter subscriber growth. But will the services ever manage to dethrone and then hold a lead over Spotify in the all-important U.S. market? That interesting question is taking center stage heading into 2027, and as some will [&#8230;]</p>
+                <p><strong>링크:</strong> <a href="https://www.digitalmusicnews.com/2026/12/30/spotify-market-share-competition-analysis/" target="_blank">https://www.digitalmusicnews.com/2026/12/30/spotify-market-share-competition-analysis/</a></p>
+            </div>
+            <h2 id='k-pop_music_industry'>📰 K-pop Music Industry</h2>
+            <div class="article">
+                <h3>Choi Hyun Wook Is A Mysterious Vampire Hunter In “Portraits Of Delusion”</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> <p>Disney+’s upcoming original series “Portraits of Delusion” has unveiled new stills of Choi Hyun Wook as a vampire hunter! Based on a popular webtoon, “Portraits of Delusion” is a vampire mystery thriller set in 1935 Gyeongseong. Kim Seon Ho stars as Yun Iho, an artist commissioned to paint the portrait of the reclusive Song Jeong&#8230; <a class="more-link" href="https://www.soompi.com/article/1901735wpp/choi-hyun-wook-is-a-mysterious-vampire-hunter-in-portraits-of-delusion">Continue reading <span class="screen-reader-text">Choi Hyun Wook Is A Mysterious Vampire Hunter In &#8220;Portraits Of Delusion&#8221;</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1901735wpp/choi-hyun-wook-is-a-mysterious-vampire-hunter-in-portraits-of-delusion">Choi Hyun Wook Is A Mysterious Vampire Hunter In &#8220;Portraits Of Delusion&#8221;</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1901735wpp/choi-hyun-wook-is-a-mysterious-vampire-hunter-in-portraits-of-delusion" target="_blank">https://www.soompi.com/article/1901735wpp/choi-hyun-wook-is-a-mysterious-vampire-hunter-in-portraits-of-delusion</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Top 5 K-Dramas On Viki In December 2026</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> <p>The holidays are here, and so is the perfect excuse to stay in and binge! Here are the top five K-dramas that received the most love on Viki this past month: In no particular order. &#8220;Family Matters 2&#8221; “Family Matters” tells the story of a mother with the special ability to freely edit people’s memories.&#8230; <a class="more-link" href="https://www.soompi.com/article/1900846wpp/top-5-k-dramas-on-viki-in-december-2026">Continue reading <span class="screen-reader-text">Top 5 K-Dramas On Viki In December 2026</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1900846wpp/top-5-k-dramas-on-viki-in-december-2026">Top 5 K-Dramas On Viki In December 2026</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1900846wpp/top-5-k-dramas-on-viki-in-december-2026" target="_blank">https://www.soompi.com/article/1900846wpp/top-5-k-dramas-on-viki-in-december-2026</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Lee Jun Hyuk Sits Down With Oh Ye Ju Who Shows Ominous Symptoms In New Drama “EXCITATIO”</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> <p>SBS’s upcoming drama “EXCITATIO” has unveiled new stills featuring Lee Jun Hyuk and Oh Ye Ju in character! Set in the brutal world of Korea’s fiercely competitive college entrance exam system, “EXCITATIO” follows students who are lured by a mysterious stimulant promising to boost their grades, only to become targets of evil spirits. As students&#8230; <a class="more-link" href="https://www.soompi.com/article/1901727wpp/lee-jun-hyuk-sits-down-with-oh-ye-ju-who-shows-ominous-symptoms-in-new-drama-excitatio">Continue reading <span class="screen-reader-text">Lee Jun Hyuk Sits Down With Oh Ye Ju Who Shows Ominous Symptoms In New Drama &#8220;EXCITATIO&#8221;</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1901727wpp/lee-jun-hyuk-sits-down-with-oh-ye-ju-who-shows-ominous-symptoms-in-new-drama-excitatio">Lee Jun Hyuk Sits Down With Oh Ye Ju Who Shows Ominous Symptoms In New Drama &#8220;EXCITATIO&#8221;</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1901727wpp/lee-jun-hyuk-sits-down-with-oh-ye-ju-who-shows-ominous-symptoms-in-new-drama-excitatio" target="_blank">https://www.soompi.com/article/1901727wpp/lee-jun-hyuk-sits-down-with-oh-ye-ju-who-shows-ominous-symptoms-in-new-drama-excitatio</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Watch: Jang Ki Yong And Oh Jung Se Begin Strategic Brain Games In New Drama Teaser</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> <p>MBC&#8217;s upcoming drama “Law of the Line” (literal title) has unveiled its broadcast plans with a new teaser! “Law of the Line” is an office drama about Tak Do Il (Jang Ki Yong), a bank employee with no institutional backing or influential personal connections, who enters the world of corporate politics. The series explores internal&#8230; <a class="more-link" href="https://www.soompi.com/article/1901719wpp/watch-jang-ki-yong-and-oh-jung-se-begin-strategic-brain-games-in-new-drama-teaser">Continue reading <span class="screen-reader-text">Watch: Jang Ki Yong And Oh Jung Se Begin Strategic Brain Games In New Drama Teaser</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1901719wpp/watch-jang-ki-yong-and-oh-jung-se-begin-strategic-brain-games-in-new-drama-teaser">Watch: Jang Ki Yong And Oh Jung Se Begin Strategic Brain Games In New Drama Teaser</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1901719wpp/watch-jang-ki-yong-and-oh-jung-se-begin-strategic-brain-games-in-new-drama-teaser" target="_blank">https://www.soompi.com/article/1901719wpp/watch-jang-ki-yong-and-oh-jung-se-begin-strategic-brain-games-in-new-drama-teaser</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>Watch: Kang Ha Neul And Kim Hye Jun Meet As Psychiatry Residents In New Drama “Mind Doctor” Teaser</h3>
+                <p><strong>날짜:</strong> 2026-12-31</p>
+                <p><strong>요약:</strong> <p>Kang Ha Neul&#8217;s first medical drama &#8220;Mind Doctor” has unveiled its broadcast plans with a new teaser! MBC’s upcoming Friday-Saturday drama “Mind Doctor” follows the story of a genius surgeon who abandons everything after his older brother’s death and goes to work in psychiatry, becoming a true doctor of the heart. The drama explores the&#8230; <a class="more-link" href="https://www.soompi.com/article/1901705wpp/watch-kang-ha-neul-and-kim-hye-jun-meet-as-psychiatry-residents-in-new-drama-mind-doctor-teaser">Continue reading <span class="screen-reader-text">Watch: Kang Ha Neul And Kim Hye Jun Meet As Psychiatry Residents In New Drama &#8220;Mind Doctor&#8221; Teaser</span></a></p>
+<p>The post <a href="https://www.soompi.com/article/1901705wpp/watch-kang-ha-neul-and-kim-hye-jun-meet-as-psychiatry-residents-in-new-drama-mind-doctor-teaser">Watch: Kang Ha Neul And Kim Hye Jun Meet As Psychiatry Residents In New Drama &#8220;Mind Doctor&#8221; Teaser</a> appeared first on <a href="https://www.soompi.com">Soompi</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://www.soompi.com/article/1901705wpp/watch-kang-ha-neul-and-kim-hye-jun-meet-as-psychiatry-residents-in-new-drama-mind-doctor-teaser" target="_blank">https://www.soompi.com/article/1901705wpp/watch-kang-ha-neul-and-kim-hye-jun-meet-as-psychiatry-residents-in-new-drama-mind-doctor-teaser</a></p>
+            </div>
+            <h2 id='india_music_industry'>📰 India Music Industry</h2>
+            <div class="article">
+                <h3>The 25 Best Indian Albums and EPs of 2026</h3>
+                <p><strong>날짜:</strong> 2026-12-30</p>
+                <p><strong>요약:</strong> <figure><img alt="Best Indian albums EPs of 2026" class="attachment-medium size-medium wp-post-image" height="270" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/Best-Indian-Albums-EPs-2026-480x270.jpg" width="480" /></figure>
+<p>The likes of King and Chaar Diwaari brought top-level Bollywood singers into their world, while hip-hop stars like Raga and Sambata stayed true to their styles, and groups ranging from The F16s to The Down Troddence to OutStation shone bright </p>
+<p>The post <a href="https://rollingstoneindia.com/best-indian-albums-eps-2026-chaar-diwaari-outstation-nanku-king/">The 25 Best Indian Albums and EPs of 2026</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/best-indian-albums-eps-2026-chaar-diwaari-outstation-nanku-king/" target="_blank">https://rollingstoneindia.com/best-indian-albums-eps-2026-chaar-diwaari-outstation-nanku-king/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>The 10 Best World Cinema of 2026</h3>
+                <p><strong>날짜:</strong> 2026-12-29</p>
+                <p><strong>요약:</strong> <figure><img alt="Best World Films 2026" class="attachment-medium size-medium wp-post-image" height="360" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/Best-World-Films-of-2026-480x360.jpg" width="480" /></figure>
+<p>Living with grief ('Blue Heron'), traveling through time ('Chronovisor'), a glimpse into history ('Fatherland'), climate crisis ('Digger,' 'Nuisance Bear') and taking community theater seriously ('The Debut'), here are the standout films of this year </p>
+<p>The post <a href="https://rollingstoneindia.com/best-world-cinema-films-2026-digger-fatherland-iron-boy/">The 10 Best World Cinema of 2026 </a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/best-world-cinema-films-2026-digger-fatherland-iron-boy/" target="_blank">https://rollingstoneindia.com/best-world-cinema-films-2026-digger-fatherland-iron-boy/</a></p>
+            </div>
+            
+            <div class="article">
+                <h3>‘Chicago’ Brings Back the Jazz Age to Mumbai This January</h3>
+                <p><strong>날짜:</strong> 2026-12-29</p>
+                <p><strong>요약:</strong> <figure><img alt="Chicago NMACC Mumbai" class="attachment-medium size-medium wp-post-image" height="360" src="https://rollingstoneindia.com/wp-content/uploads/2026/12/Chicago_Tomoko-Hidaki-5-1-480x360.jpg" width="480" /></figure>
+<p>The renowned musical’s director Tania Nardini on what to expect as the international tour stops by India at the NMACC</p>
+<p>The post <a href="https://rollingstoneindia.com/chicago-nmacc-musical-preview-tania-nardini/">‘Chicago’ Brings Back the Jazz Age to Mumbai This January</a> appeared first on <a href="https://rollingstoneindia.com">Rolling Stone India</a>.</p></p>
+                <p><strong>링크:</strong> <a href="https://rollingstoneindia.com/chicago-nmacc-musical-preview-tania-nardini/" target="_blank">https://rollingstoneindia.com/chicago-nmacc-musical-preview-tania-nardini/</a></p>
+            </div>
+            
+        <script>
+        const navLinks = document.querySelectorAll('nav a');
+        const sections = [...document.querySelectorAll('main h2')];
+    
+        window.addEventListener('scroll', () => {
+          let current = '';
+          for (const section of sections) {
+            const sectionTop = section.offsetTop - 120;
+            if (pageYOffset >= sectionTop) {
+              current = section.getAttribute('id');
+            }
+          }
+    
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + current) {
+              link.classList.add('active');
+              
+              // 👉 메뉴가 너무 길 경우, 해당 메뉴 자동 스크롤
+              link.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+
+            }
+          });
+        });
+        document.getElementById('scroll-left').addEventListener('click', () => {
+          document.getElementById('category-nav').scrollBy({ left: -200, behavior: 'smooth' });
+        });
+
+        document.getElementById('scroll-right').addEventListener('click', () => {
+          document.getElementById('category-nav').scrollBy({ left: 200, behavior: 'smooth' });
+        });
+      </script>
+</main>
+</body>
+</html>
